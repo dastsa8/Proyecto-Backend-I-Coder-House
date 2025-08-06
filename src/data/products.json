@@ -1,0 +1,81 @@
+[
+  {
+    "id": "1754517059208",
+    "title": "Cactus Echinopsis",
+    "description": "Cactus esférico con floración anual.",
+    "code": "CACT-001",
+    "price": 9500,
+    "status": true,
+    "stock": 12,
+    "category": "Suculentas",
+    "thumbnails": [
+      "Multimedia/cactus1.jpg",
+      "Multimedia/cactus2.jpg"
+    ]
+  },
+  {
+    "id": "1754517526707",
+    "title": "Helecho Boston",
+    "description": "Helecho Boston colgante, 3lts, ideal para interiores",
+    "code": "PL005",
+    "price": 6800,
+    "status": true,
+    "stock": 12,
+    "category": "Plantas de Interior",
+    "thumbnails": [
+      "Multimedia/helecho.jpg"
+    ]
+  },
+  {
+    "id": "1754517796064",
+    "title": "Rosa Trepadora",
+    "description": "Rosa trepadora roja, florece varias veces al año. Maceta 5lts.",
+    "code": "FL010",
+    "price": 15000,
+    "status": true,
+    "stock": 20,
+    "category": "Plantas Trepadoras",
+    "thumbnails": [
+      "Multimedia/rosa_trepadora.jpg"
+    ]
+  },
+  {
+    "id": "1754517851026",
+    "title": "Cactus San Pedro",
+    "description": "Cactus San Pedro de 30cm, resistente a la sequía.",
+    "code": "CA011",
+    "price": 9000,
+    "status": true,
+    "stock": 15,
+    "category": "Cactus y Suculentas",
+    "thumbnails": [
+      "Multimedia/cactus_sanpedro.jpg"
+    ]
+  },
+  {
+    "id": "1754517910087",
+    "title": "Orquídea Phalaenopsis",
+    "description": "Orquídea blanca, floración prolongada, maceta de cerámica.",
+    "code": "OR012",
+    "price": 22000,
+    "status": true,
+    "stock": 10,
+    "category": "Plantas de Interior",
+    "thumbnails": [
+      "Multimedia/orquidea.jpg"
+    ]
+  },
+  {
+    "id": "1754518064891",
+    "title": "Pino Bonsái",
+    "description": "Bonsái de pino de 5 años, maceta artesanal.",
+    "code": "BO013",
+    "price": 35000,
+    "status": true,
+    "stock": 5,
+    "category": "Bonsáis",
+    "thumbnails": [
+      "Multimedia/pino_bonsai.jpg"
+    ]
+  }
+]
